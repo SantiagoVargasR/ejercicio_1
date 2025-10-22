@@ -1,0 +1,14 @@
+<h1>WELCOME NEW TEACHER</h1>
+
+<h3> <em>complete the form below</em></h3>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>
+        save
+    </button>
+    <button>
+        <a href="{% url 'home' %}">back</a>
+    </button>
+</form>

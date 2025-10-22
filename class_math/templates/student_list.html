@@ -1,0 +1,23 @@
+<h1> Students </h1>
+
+
+{% for student in students %}
+
+	<li>{{ student.name }}</li>
+	age: {{ student.age }}
+	<br>
+	grade: {{ student.grade }}
+	<br>
+	subject: {{ student.subject }}
+	<br><br>
+	<hr>
+
+{% endfor %}
+
+<button>
+	<a href="{% url 'home' %}">
+	back to menu
+	</a>
+</button>
+
+

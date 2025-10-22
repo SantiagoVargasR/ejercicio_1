@@ -1,0 +1,18 @@
+<h1> Teachers </h1>
+
+
+{% for teacher in teachers %}
+
+<li>{{ teacher.name_teacher }}</li>
+subject: {{ teacher.subject }}
+<br><br>
+<hr>
+
+{% endfor %}
+
+
+<button>
+    <a href="{% url 'home' %}">
+        back to menu
+    </a>
+</button>
